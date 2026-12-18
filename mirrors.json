@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "defaultRegion": "global",
+  "mirrors": [
+    {
+      "id": "eu-fra-01",
+      "name": "Awesome-OS EU Frankfurt OCI-CAS Mirror",
+      "region": "eu",
+      "casBaseUrl": "https://eu-cas.awesome-os.org/v2/cas",
+      "releasesBaseUrl": "https://eu-releases.awesome-os.org/awesome-os",
+      "priority": 10,
+      "healthy": true,
+      "latencyMs": 14,
+      "fallback": false,
+      "capabilities": ["oci-cas", "github-releases"]
+    },
+    {
+      "id": "eu-ams-02",
+      "name": "Awesome-OS EU Amsterdam OCI-CAS Mirror",
+      "region": "eu",
+      "casBaseUrl": "https://eu-ams-cas.awesome-os.org/v2/cas",
+      "releasesBaseUrl": "https://eu-ams-releases.awesome-os.org/awesome-os",
+      "priority": 20,
+      "healthy": true,
+      "latencyMs": 22,
+      "fallback": false,
+      "capabilities": ["oci-cas", "github-releases"]
+    },
+    {
+      "id": "us-iad-01",
+      "name": "Awesome-OS US Ashburn OCI-CAS Mirror",
+      "region": "us",
+      "casBaseUrl": "https://us-cas.awesome-os.org/v2/cas",
+      "releasesBaseUrl": "https://us-releases.awesome-os.org/awesome-os",
+      "priority": 10,
+      "healthy": true,
+      "latencyMs": 18,
+      "fallback": false,
+      "capabilities": ["oci-cas", "github-releases"]
+    },
+    {
+      "id": "ap-tok-01",
+      "name": "Awesome-OS AP Tokyo OCI-CAS Mirror",
+      "region": "ap",
+      "casBaseUrl": "https://ap-cas.awesome-os.org/v2/cas",
+      "releasesBaseUrl": "https://ap-releases.awesome-os.org/awesome-os",
+      "priority": 10,
+      "healthy": true,
+      "latencyMs": 25,
+      "fallback": false,
+      "capabilities": ["oci-cas", "github-releases"]
+    },
+    {
+      "id": "global-github-01",
+      "name": "GitHub Awesome-OS Global Fallback",
+      "region": "global",
+      "casBaseUrl": "https://github.com/awesome-os/cas/releases/download/cas",
+      "releasesBaseUrl": "https://github.com/awesome-os",
+      "priority": 100,
+      "healthy": true,
+      "latencyMs": 65,
+      "fallback": true,
+      "capabilities": ["oci-cas", "github-releases"]
+    }
+  ]
+}

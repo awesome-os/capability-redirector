@@ -1,0 +1,16 @@
+{
+  "name": "@awesome-os/capability-redirector",
+  "version": "0.0.0-t60b6a375.abe9f12a.541cf484.0",
+  "type": "module",
+  "description": "Awesome-OS geo-aware OCI-CAS & GitHub Release capability mirror redirector with health failover",
+  "exports": {
+    ".": "./src/index.mts",
+    "./server": "./src/server.mts"
+  },
+  "scripts": {
+    "test": "node --test tests/redirector.test.mts",
+    "start": "node src/server.mts",
+    "build:prebuilt": "node scripts/build-prebuilt.mts --pack"
+  },
+  "license": "Apache-2.0"
+}

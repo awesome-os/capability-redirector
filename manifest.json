@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.awesome-os.capability-redirector",
+  "name": "Awesome-OS Capability Redirector",
+  "version": "0.0.0-t60b6a375.abe9f12a.541cf484.0",
+  "license": "Apache-2.0",
+  "author": "awesome-os",
+  "description": "Geo-aware OCI-CAS and GitHub Release capability mirror redirector with health failover.",
+  "kinds": [
+    "service"
+  ],
+  "isolation": "section",
+  "osCaps": [
+    "PROACTOR_NATIVE_IO",
+    "OUTPUTS"
+  ],
+  "provides": [
+    "redirector.resolve",
+    "redirector.health",
+    "redirector.serve"
+  ],
+  "entryPoints": {
+    "index": "src/index.mts",
+    "server": "src/server.mts"
+  },
+  "prebuilt": "prebuilt/manifest",
+  "triplet": {
+    "abi": "60b6a375",
+    "signature": "abe9f12a",
+    "impl": "541cf484"
+  }
+}

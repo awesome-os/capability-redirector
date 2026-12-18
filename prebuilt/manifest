@@ -1,0 +1,12 @@
+# Release OCI layers for awesome-os/capability-redirector (data-only, SHA-256 pinned)
+# Auto-maintained via SemVer-Triplet Algebra: 0.0.0-t60b6a375.abe9f12a.541cf484.0
+abi=60b6a375
+signature=abe9f12a
+impl=541cf484
+version=0.0.0-t60b6a375.abe9f12a.541cf484.0
+release=https://github.com/awesome-os/capability-redirector/releases/download/v0.0.0-t60b6a375.abe9f12a.541cf484.0
+source_commit=0000000000000000000000000000000000000000
+win32_x86_64=3fcb0a0ea362d674e9483e15a339273289de10d1ac0ca2ee075ecf2427dc22a3
+linux_x86_64=3fcb0a0ea362d674e9483e15a339273289de10d1ac0ca2ee075ecf2427dc22a3
+linux_aarch64=3fcb0a0ea362d674e9483e15a339273289de10d1ac0ca2ee075ecf2427dc22a3
+darwin_arm64=3fcb0a0ea362d674e9483e15a339273289de10d1ac0ca2ee075ecf2427dc22a3
